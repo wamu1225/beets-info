@@ -159,12 +159,12 @@ const figures: Record<string, Figure> = {
   'storage-duration': {
     title: 'ビーツの保存方法ごとの日持ちの目安の棒グラフ',
     caption:
-      'ビーツの保存方法ごとの日持ちのおおよその目安です（保存状態により前後します）。冷凍がもっとも長く約3か月、生のままの冷蔵は2〜3週間、加熱後は約1週間が目安です。（模式図）',
+      'ビーツの保存方法ごとの日持ちのおおよその目安です（保存状態により前後します）。冷凍がもっとも長く約3か月、生のままの冷蔵は2〜3週間、加熱後は3〜4日が目安です。（模式図）',
     svg: `<svg viewBox="0 0 425 215" xmlns="http://www.w3.org/2000/svg" width="100%" style="max-width:400px;height:auto;display:block;margin:0 auto">
   <line x1="115" y1="8" x2="115" y2="195" stroke="#e7d6da" stroke-width="1"/>
   <text x="8" y="38" font-size="17" font-weight="600" fill="#333">加熱後・冷蔵</text>
-  <rect x="115" y="20" width="19" height="30" rx="3" fill="#c98aa0"/>
-  <text x="142" y="40" font-size="17" fill="#555">約1週間</text>
+  <rect x="115" y="20" width="10" height="30" rx="3" fill="#c98aa0"/>
+  <text x="133" y="40" font-size="17" fill="#555">3〜4日</text>
   <text x="8" y="86" font-size="17" font-weight="600" fill="#333">生・冷蔵</text>
   <rect x="115" y="68" width="46" height="30" rx="3" fill="#b25c79"/>
   <text x="169" y="88" font-size="17" fill="#555">2〜3週間</text>
