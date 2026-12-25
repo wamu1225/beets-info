@@ -169,8 +169,8 @@ const figures: Record<string, Figure> = {
   <rect x="115" y="68" width="46" height="30" rx="3" fill="#b25c79"/>
   <text x="169" y="88" font-size="17" fill="#555">2〜3週間</text>
   <text x="8" y="134" font-size="17" font-weight="600" fill="#333">ピクルス</text>
-  <rect x="115" y="116" width="46" height="30" rx="3" fill="#9c3358"/>
-  <text x="169" y="136" font-size="17" fill="#555">2〜3週間</text>
+  <rect x="115" y="116" width="37" height="30" rx="3" fill="#9c3358"/>
+  <text x="160" y="136" font-size="17" fill="#555">約2週間</text>
   <text x="8" y="182" font-size="17" font-weight="600" fill="#333">冷凍</text>
   <rect x="115" y="164" width="220" height="30" rx="3" fill="#8B1538"/>
   <text x="343" y="184" font-size="17" fill="#555">約3ヶ月</text>
